@@ -1,8 +1,8 @@
 # Starkins Launcher
 
-[Starkins Launcher 2.0.0 für Windows x64 herunterladen](https://raw.githubusercontent.com/Lechon88/Starkins-Launcher/main/packages/2.0.0/Starkins_Launcher_v2.0.0.exe) · [Dirt Town](https://github.com/Lechon88/Starkins-DirtTown-Launcher) · [Statistik](https://starkins-dirttown-stats.lechon88.chatgpt.site)
+[Starkins Launcher 2.1.0 für Windows x64 herunterladen](https://raw.githubusercontent.com/Lechon88/Starkins-Launcher/main/packages/2.1.0/Starkins_Launcher_v2.1.0.exe) · [Dirt Town](https://github.com/Lechon88/Starkins-DirtTown-Launcher) · [Statistik](https://starkins-dirttown-stats.lechon88.chatgpt.site)
 
-Der Launcher verwaltet Projekte in einem gemeinsamen Fenster. Beim ersten Start einen Anzeigenamen wählen und unter **Meine Projekte** den Eintrag **Dirt Town** öffnen. Das Modul lädt einmalig rund 7,7 MB. Über **Alle Projekte** geht es zurück. Bereits geladene Module stehen auch offline zur Verfügung.
+Der Launcher verwaltet Projekte in einem gemeinsamen Fenster. Beim ersten Start einen Anzeigenamen wählen und **Dirt Town** direkt im Dashboard öffnen. Unter **Projekte** lässt sich das aktive Projekt wechseln. Im Dashboard kannst du auch [Starkins Discord](https://discord.gg/tTJYVGn5n3) öffnen oder den Einladungslink kopieren. Das Modul lädt einmalig rund 7,7 MB. Über **Alle Projekte** geht es zurück. Bereits geladene Module stehen auch offline zur Verfügung.
 
 Windows 10 oder 11, x64, .NET Framework 4.8. Die EXE ist nicht digital signiert. Bei einem bekannten Launcher-Update muss dieses zuerst installiert werden.
 

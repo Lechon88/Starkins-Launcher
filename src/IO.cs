@@ -15,7 +15,7 @@ public class Asset { public string file {get;set;} public long bytes {get;set;} 
 public class LauncherRelease { public string version {get;set;} public Asset asset {get;set;} }
 internal static partial class Catalogs {
  internal const string Repo="Lechon88/Starkins-Launcher";
- internal static readonly Version Current=new Version("2.0.0");
+ internal static readonly Version Current=new Version("2.1.0");
  internal static string StoreRoot { get {return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Starkins","Launcher");} }
  internal static string Legacy { get {return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Starkins","DirtTownLauncher");} }
  internal static readonly JavaScriptSerializer Json=new JavaScriptSerializer{MaxJsonLength=1024*1024,RecursionLimit=32};
@@ -34,7 +34,7 @@ internal static partial class Catalogs {
   Uri next=new Uri(url);
   for(int tries=0;tries<6;tries++) {
    if(next.Scheme!="https"||!next.IsDefaultPort||next.UserInfo!=""||!(new[]{"github.com","api.github.com","raw.githubusercontent.com","release-assets.githubusercontent.com","objects.githubusercontent.com","github-releases.githubusercontent.com"}).Contains(next.Host))throw new IOException("Unzulässiges Download-Ziel.");
-   var req=(HttpWebRequest)WebRequest.Create(next);req.AllowAutoRedirect=false;req.Timeout=max==2097152?6500:15000;req.ReadWriteTimeout=max==2097152?6500:20000;req.UserAgent="Starkins-Launcher/2.0.0";req.CachePolicy=new System.Net.Cache.RequestCachePolicy(System.Net.Cache.RequestCacheLevel.NoCacheNoStore);
+   var req=(HttpWebRequest)WebRequest.Create(next);req.AllowAutoRedirect=false;req.Timeout=max==2097152?6500:15000;req.ReadWriteTimeout=max==2097152?6500:20000;req.UserAgent="Starkins-Launcher/2.1.0";req.CachePolicy=new System.Net.Cache.RequestCachePolicy(System.Net.Cache.RequestCacheLevel.NoCacheNoStore);
    using(var resp=(HttpWebResponse)req.GetResponse()) {
     int code=(int)resp.StatusCode;
     if(code>=300&&code<400){string dest=resp.Headers["Location"];if(String.IsNullOrEmpty(dest))throw new IOException("Download-Weiterleitung fehlt.");next=new Uri(next,dest);continue;}

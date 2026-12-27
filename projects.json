@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "launcher": {
-    "version": "2.0.0",
+    "version": "2.1.0",
     "asset": {
-      "file": "Starkins_Launcher_v2.0.0.exe",
-      "bytes": 409600,
-      "sha256": "cf03d3db2644c9d034c3b293b73ad594b15cf39962c8b2f3c04d8cbe0dd0b799",
-      "url": "https://raw.githubusercontent.com/Lechon88/Starkins-Launcher/main/packages/2.0.0/Starkins_Launcher_v2.0.0.exe"
+      "file": "Starkins_Launcher_v2.1.0.exe",
+      "bytes": 413696,
+      "sha256": "91f4d3503f9607b6764b9ced3a6cce27f67c8d09ab4b64a37d076db5a18f1ac9",
+      "url": "https://raw.githubusercontent.com/Lechon88/Starkins-Launcher/main/packages/2.1.0/Starkins_Launcher_v2.1.0.exe"
     }
   },
   "projects": [
