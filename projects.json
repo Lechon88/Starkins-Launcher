@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "launcher": {
+    "version": "2.0.0",
+    "asset": {
+      "file": "Starkins_Launcher_v2.0.0.exe",
+      "bytes": 409600,
+      "sha256": "cf03d3db2644c9d034c3b293b73ad594b15cf39962c8b2f3c04d8cbe0dd0b799",
+      "url": "https://raw.githubusercontent.com/Lechon88/Starkins-Launcher/main/packages/2.0.0/Starkins_Launcher_v2.0.0.exe"
+    }
+  },
+  "projects": [
+    {
+      "id": "dirt-town",
+      "name": "Dirt Town",
+      "description": "Verwalte deine Mods, prüfe die Installation und starte Dirt Town direkt über Steam.",
+      "repository": "Lechon88/Starkins-DirtTown-Launcher",
+      "kind": "winforms-v1",
+      "baseline": {
+        "version": "1.0.0",
+        "asset": {
+          "file": "Starkins_DirtTown_v1.0.0.exe",
+          "bytes": 8057856,
+          "sha256": "f70387a74f9d3d1def3d6c25c1c7602b884e661482bb84df25f6545a0562174f",
+          "url": "https://raw.githubusercontent.com/Lechon88/Starkins-DirtTown-Launcher/main/packages/1.0.0/Starkins_DirtTown_v1.0.0.exe"
+        }
+      }
+    }
+  ]
+}
