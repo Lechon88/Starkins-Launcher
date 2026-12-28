@@ -34,7 +34,7 @@ internal sealed partial class MainWindow {
    var prev=Path.Combine(Catalogs.Legacy,"launcher-user.json");
    if(File.Exists(prev))Catalogs.Save(identityFile,File.ReadAllBytes(prev));
   }
-  LoadIdentity();catalog=Catalogs.Initial(root);
+  LoadIdentity();catalog=Catalogs.Initial(root);ReadNewsCache();
   if(live)Cover("Suche nach Updates","Die Launcher-Version wird überprüft …");
   Shown+=delegate{if(live)RefreshOnline();else Route();};
  }
@@ -114,5 +114,6 @@ internal sealed partial class MainWindow {
  }
 }
 }
+
 
 

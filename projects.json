@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "launcher": {
-    "version": "2.1.0",
+    "version": "2.2.0",
     "asset": {
-      "file": "Starkins_Launcher_v2.1.0.exe",
-      "bytes": 413696,
-      "sha256": "91f4d3503f9607b6764b9ced3a6cce27f67c8d09ab4b64a37d076db5a18f1ac9",
-      "url": "https://raw.githubusercontent.com/Lechon88/Starkins-Launcher/main/packages/2.1.0/Starkins_Launcher_v2.1.0.exe"
+      "file": "Starkins_Launcher_v2.2.0.exe",
+      "bytes": 444416,
+      "sha256": "b1f7efbd5c92e805cc1ac6e51100be23c24aa416456c2a3468dd72d785edebcd",
+      "url": "https://raw.githubusercontent.com/Lechon88/Starkins-Launcher/main/packages/2.2.0/Starkins_Launcher_v2.2.0.exe"
     }
   },
   "projects": [
@@ -18,12 +18,12 @@
       "repository": "Lechon88/Starkins-DirtTown-Launcher",
       "kind": "winforms-v1",
       "baseline": {
-        "version": "1.0.0",
+        "version": "1.1.0",
         "asset": {
-          "file": "Starkins_DirtTown_v1.0.0.exe",
-          "bytes": 8057856,
-          "sha256": "f70387a74f9d3d1def3d6c25c1c7602b884e661482bb84df25f6545a0562174f",
-          "url": "https://raw.githubusercontent.com/Lechon88/Starkins-DirtTown-Launcher/main/packages/1.0.0/Starkins_DirtTown_v1.0.0.exe"
+          "file": "Starkins_DirtTown_v1.1.0.exe",
+          "bytes": 8199168,
+          "sha256": "b1d9696a334ed4e585591876d80841f0fba7760911b569fcda092b622d71f4e9",
+          "url": "https://raw.githubusercontent.com/Lechon88/Starkins-DirtTown-Launcher/main/packages/1.1.0/Starkins_DirtTown_v1.1.0.exe"
         }
       }
     }

@@ -14,8 +14,8 @@ using System.Collections.Generic;
 [assembly: AssemblyTitle("Starkins Launcher")]
 [assembly: AssemblyProduct("Starkins Launcher")]
 [assembly: AssemblyCompany("Starkins")]
-[assembly: AssemblyVersion("2.1.0.0")]
-[assembly: AssemblyFileVersion("2.1.0.0")]
+[assembly: AssemblyVersion("2.2.0.0")]
+[assembly: AssemblyFileVersion("2.2.0.0")]
 
 namespace StarkinsLauncher {
 internal sealed partial class MainWindow : Form {

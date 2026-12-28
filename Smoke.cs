@@ -53,7 +53,7 @@ class Smoke {
  using(var f=Show(temp)){Find(f,"Projekte").PerformClick();Find(f,"Testprojekt").PerformClick();Snap(f,"list");Find(f,"Dashboard").PerformClick();Check(All(f).OfType<Label>().Any(l=>l.Text=="Testprojekt"),"second entry");}
  extra.id=dt.id;
  try{Catalogs.Parse(Encoding.UTF8.GetBytes(Catalogs.Json.Serialize(c)));throw new Exception("duplicate");}catch(InvalidDataException){}
- c.projects=new[]{dt};c.launcher=new LauncherRelease{version="2.1.1",asset=new Asset{file="next.exe",url=Catalogs.Raw(Catalogs.Repo)+"packages/2.1.1/next.exe",sha256=asset.sha256,bytes=asset.bytes}};
+ c.projects=new[]{dt};c.launcher=new LauncherRelease{version="2.2.1",asset=new Asset{file="next.exe",url=Catalogs.Raw(Catalogs.Repo)+"packages/2.2.1/next.exe",sha256=asset.sha256,bytes=asset.bytes}};
  Catalogs.Save(Path.Combine(temp,"projects.json"),Encoding.UTF8.GetBytes(Catalogs.Json.Serialize(c)));
  using(var f=Show(temp)){Check(Find(f,"Jetzt aktualisieren")!=null&&Find(f,"Öffnen")==null,"mandatory gate");}
  Console.WriteLine("PASS dashboard, Discord open + copy targets, name, launcher gate, multi-project, nested Dirt Town, cached reload, worker path and navigation");return 0;

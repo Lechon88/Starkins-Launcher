@@ -22,7 +22,7 @@ internal sealed partial class MainWindow {
   return c;
  }
  void Navigate(bool projects){
-  if(library==projects)return;
+  if(!newsPage&&library==projects)return;newsPage=false;
   library=projects;DrawPage();
  }
  void DrawPage(){
@@ -36,12 +36,14 @@ internal sealed partial class MainWindow {
    Picture(head,logo,26,12,48,50);
    L(head,"STARKINS",82,11,166,30,22,Ink,true);
    L(head,"LAUNCHER",84,40,166,19,12,Teal,true);
-   B(head,"Dashboard",264,10,125,54,Side,library?Soft:Ink,delegate{Navigate(false);});
-   B(head,"Projekte",409,10,104,54,Side,library?Ink:Soft,delegate{Navigate(true);});
-   P(head,library?418:276,71,library?86:101,3,Gold);
+   B(head,"Dashboard",264,10,125,54,Side,library||newsPage?Soft:Ink,delegate{Navigate(false);});
+   B(head,"Projekte",409,10,104,54,Side,library&&!newsPage?Ink:Soft,delegate{Navigate(true);});
+   B(head,"News",526,10,89,54,Side,newsPage?Ink:Soft,delegate{if(!newsPage){newsPage=true;DrawPage();RefreshNews();}});
+   P(head,newsPage?538:library?418:276,71,newsPage?66:library?86:101,3,Gold);
    var profile=Round(B(head,user.name+"   ·   Profil",842,17,222,41,Card,Ink,delegate{ShowName();}));
    profile.AutoEllipsis=true;profile.AccessibleName="Profil bearbeiten";
    P(main,0,75,1096,1,Card);
+   if(newsPage){DrawNews();return;}
    L(main,library?"Meine Projekte":"Hallo, "+user.name+"!",29,92,1028,46,30,Ink,true);
    L(main,library?"Wähle ein Projekt aus der Liste aus.":"Willkommen zurück im Starkins Launcher.",31,137,1030,24,16,Soft);
    DrawProject(active);
@@ -134,3 +136,4 @@ internal sealed partial class MainWindow {
  }
 }
 }
+
